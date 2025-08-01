@@ -1,0 +1,4 @@
+name: EntityPlugin
+version: '1.0.0'
+main: com.fractial.entityPlugin.EntityPlugin
+api-version: '1.21'
